@@ -1,0 +1,1143 @@
+body.tungi-rejim {
+    --fon: #121212;
+    --matn: #ffffff;
+    --sarlavha-fon: #000000;
+    --karta-fon: #242424;
+    --bolim-fon: #181818;
+    --chegara: #333;
+    --menyu-matn: #ffffff;
+    --kiritish-fon: #2a2a2a;
+    --footer-oq-fon: #1e1e1e;
+    --footer-nav-rang: #ccc;
+    --soya: rgba(0, 0, 0, 0.3);
+    --modal-fon: #242424;
+}
+
+body {
+    --fon: #f8f9fa;
+    --matn: #000000;
+    --sarlavha-fon: #ffffff;
+    --karta-fon: #ffffff;
+    --bolim-fon: #ffffff;
+    --chegara: #e0e0e0;
+    --menyu-matn: #000000;
+    --kiritish-fon: #f5f5f5;
+    --footer-oq-fon: #f1f1f1;
+    --footer-nav-rang: #555;
+    --soya: rgba(0, 0, 0, 0.08);
+    --modal-fon: #ffffff;
+    --menyu-ustida: #fff3e0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', Arial, sans-serif;
+    background: var(--fon);
+    color: var(--matn);
+    transition: background .3s, color .3s;
+}
+
+.yuqori-sarlavha {
+    padding: 14px 0;
+    background: var(--sarlavha-fon);
+    box-shadow: 0 2px 8px var(--soya);
+    transition: background .3s;
+}
+
+.sarlavha-ichki {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.logotip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+}
+
+.logotip-belgi {
+    font-size: 28px;
+}
+
+.logotip-matn {
+    font-size: 22px;
+    font-weight: 800;
+    color: #E65100;
+}
+
+.logotip-matn span {
+    color: #0056b3;
+}
+
+.qidiruv-paneli {
+    flex: 1 1 280px;
+    display: flex;
+    background: var(--kiritish-fon);
+    border-radius: 10px;
+    padding: 5px 14px;
+    border: 1px solid var(--chegara);
+    max-width: 420px;
+}
+
+.qidiruv-paneli input {
+    border: none;
+    background: transparent;
+    width: 100%;
+    padding: 7px;
+    outline: none;
+    color: var(--matn);
+    font-family: 'Nunito', sans-serif;
+}
+
+.qidiruv-tugmasi {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    color: var(--menyu-matn);
+}
+
+.sarlavha-asboblar {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+
+.magazin-havola,
+.yordam {
+    cursor: pointer;
+    font-size: 13px;
+    color: var(--menyu-matn);
+    font-weight: 600;
+}
+
+.foydalanuvchi-amallar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.kirish-havola {
+    background: #E65100;
+    color: #fff;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .2s, transform .1s;
+    font-family: 'Nunito', sans-serif;
+}
+
+.kirish-havola:hover {
+    background: #bf360c;
+    transform: scale(1.04);
+}
+
+.savat-tugmasi {
+    background: #00c853;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 700;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background .2s;
+    font-family: 'Nunito', sans-serif;
+    display: none;
+    align-items: center;
+    gap: 5px;
+}
+
+.savat-tugmasi.korin {
+    display: flex;
+}
+
+.savat-tugmasi:hover {
+    background: #009c3e;
+}
+
+.mavzu-almashtirish {
+    background: var(--kiritish-fon);
+    border: 1px solid var(--chegara);
+    border-radius: 20px;
+    padding: 6px 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all .2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.mavzu-almashtirish:hover {
+    transform: scale(1.1);
+}
+
+.quyi-nav {
+    background: #E65100;
+    padding: 11px 0;
+}
+
+.nav-ichki {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.nav-menyu {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 16px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menyu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 13px;
+    padding: 3px 0;
+}
+
+.asosiy-wrap {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 15px;
+}
+
+.toifa-blok {
+    margin-bottom: 40px;
+}
+
+.toifa-sarlavha {
+    font-size: 24px;
+    font-weight: 800;
+    color: #E65100;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #E65100;
+    display: inline-block;
+}
+
+.toifa-ichki {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+}
+
+.yon-menyu {
+    width: 250px;
+    flex-shrink: 0;
+    background: var(--karta-fon);
+    border: 1px solid var(--chegara);
+    border-radius: 10px;
+    padding: 15px 0;
+}
+
+.menyu-sarlavha {
+    padding: 0 18px 12px;
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.yon-menyu ul {
+    list-style: none;
+}
+
+.yon-menyu li a {
+    display: flex;
+    justify-content: space-between;
+    padding: 9px 18px;
+    text-decoration: none;
+    color: var(--menyu-matn);
+    font-size: 13px;
+    transition: .2s;
+    cursor: pointer;
+}
+
+.yon-menyu li a:hover {
+    background: var(--menyu-ustida);
+    color: #E65100;
+}
+
+.yon-menyu li a.filtr-faol {
+    background: #E65100;
+    color: #fff;
+}
+
+.slayder-qoplama {
+    margin-bottom: 30px;
+}
+
+.banner-rasm {
+    height: 360px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.mahsulotlar-bolim {
+    flex-grow: 1;
+    background: var(--bolim-fon);
+    padding: 20px;
+    border-radius: 12px;
+    transition: background .3s;
+}
+
+.mahsulot-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.mahsulot-karta {
+    background: var(--karta-fon);
+    border: 1px solid var(--chegara);
+    border-radius: 12px;
+    padding: 14px;
+    flex: 1 1 160px;
+    max-width: 230px;
+    position: relative;
+    transition: box-shadow .2s, background .3s;
+}
+
+.mahsulot-karta:hover {
+    box-shadow: 0 6px 16px var(--soya);
+}
+
+.chegirma-nishon {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background: #e53935;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 3px 8px;
+    border-radius: 20px;
+    z-index: 1;
+}
+
+.mahsulot-karta img {
+    width: 100%;
+    height: 150px;
+    object-fit: contain;
+    margin: 10px 0;
+    border-radius: 6px;
+    background: #f5f5f5;
+}
+
+.narx-malumot {
+    display: flex;
+    flex-direction: column;
+}
+
+.joriy-narx {
+    font-size: 16px;
+    font-weight: 800;
+    color: #E65100;
+}
+
+.eski-narx {
+    font-size: 12px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.mahsulot-nomi {
+    font-size: 12px;
+    color: var(--menyu-matn);
+    margin: 8px 0;
+    height: 38px;
+    overflow: hidden;
+}
+
+.sotib-olish-tugma {
+    width: 100%;
+    background: #00c853;
+    color: #fff;
+    border: none;
+    padding: 9px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 13px;
+    transition: background .2s;
+    font-family: 'Nunito', sans-serif;
+}
+
+.sotib-olish-tugma:hover {
+    background: #009c3e;
+}
+
+.hech-nima-topilmadi {
+    text-align: center;
+    padding: 40px;
+    font-size: 16px;
+    color: #999;
+    width: 100%;
+}
+
+.footer-kartalar {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 15px;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.footer-karta {
+    flex: 1;
+    min-width: 250px;
+    background: var(--karta-fon);
+    border-radius: 16px;
+    padding: 28px 20px;
+    text-align: center;
+    border: 1px solid var(--chegara);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.footer-karta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px var(--soya);
+}
+
+.footer-karta-icon {
+    font-size: 48px;
+    color: #E65100;
+    margin-bottom: 16px;
+}
+
+.footer-karta-title {
+    font-size: 20px;
+    font-weight: 800;
+    margin-bottom: 10px;
+    color: var(--matn);
+}
+
+.footer-karta-text {
+    font-size: 14px;
+    color: var(--menyu-matn);
+    line-height: 1.5;
+}
+
+.asosiy-footer {
+    margin-top: 50px;
+    border-top: 1px solid var(--chegara);
+}
+
+.footer-toq-sariq {
+    background: #E65100;
+    color: #fff;
+    padding: 22px 0;
+}
+
+.footer-toq-sariq-ichki {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer-aloqa {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.aloqa-element {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.aloqa-element a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-ijtimoiy {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ijtimoiy-ikonkalar {
+    display: flex;
+    gap: 8px;
+}
+
+.ijtimoiy-havola {
+    width: 34px;
+    height: 34px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    color: #E65100;
+    font-size: 18px;
+}
+
+.ijtimoiy-havola:hover {
+    box-shadow: 0 5px 14px rgba(0, 0, 0, .2);
+}
+
+.footer-oq {
+    background: var(--footer-oq-fon);
+    padding: 16px 0;
+    transition: background .3s;
+}
+
+.footer-oq-ichki {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.footer-nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+}
+
+.footer-nav a {
+    color: var(--footer-nav-rang);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.modal-qoplama {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .55);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(4px);
+}
+
+.modal-qoplama.faol {
+    display: flex;
+}
+
+.savat-modal {
+    max-width: 500px;
+    width: 90%;
+}
+
+.savat-ichki {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.savat-element {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-bottom: 1px solid var(--chegara);
+}
+
+.savat-element img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.savat-element-malumot {
+    flex: 1;
+}
+
+.savat-element-nomi {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.savat-element-narxi {
+    font-size: 12px;
+    color: #E65100;
+}
+
+.savat-ochir {
+    background: none;
+    border: none;
+    color: #e53935;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.savat-jami {
+    padding: 15px;
+    font-weight: 800;
+    font-size: 18px;
+    text-align: right;
+    border-top: 2px solid var(--chegara);
+}
+
+.aut-modal {
+    background: var(--modal-fon);
+    border-radius: 18px;
+    padding: 36px 32px;
+    width: 100%;
+    max-width: 400px;
+    position: relative;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, .25);
+    animation: paydobolish .3s ease;
+}
+
+@keyframes paydobolish {
+    from {
+        transform: scale(.85);
+        opacity: 0;
+    }
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.modal-yopish {
+    position: absolute;
+    top: 14px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--menyu-matn);
+}
+
+.modal-yopish:hover {
+    color: #E65100;
+}
+
+.aut-tablar {
+    display: flex;
+    margin-bottom: 26px;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 2px solid #E65100;
+}
+
+.aut-tab {
+    flex: 1;
+    padding: 10px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 14px;
+    color: #E65100;
+    background: transparent;
+    border: none;
+    font-family: 'Nunito', sans-serif;
+    transition: all .2s;
+}
+
+.aut-tab.faol {
+    color: #000000;
+}
+
+.aut-forma {
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.aut-forma.faol {
+    display: flex;
+}
+
+.aut-forma h2 {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--matn);
+}
+
+.aut-forma p {
+    font-size: 13px;
+    color: var(--menyu-matn);
+}
+
+.admin-maslahat {
+    background: #fff3e0;
+    border: 1px solid #ffcc80;
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 12px;
+    color: #bf360c;
+}
+
+body.tungi-rejim .admin-maslahat {
+    background: #2a1e0f;
+    border-color: #7a4a10;
+    color: #ffb74d;
+}
+
+.forma-guruh {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.forma-guruh label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--matn);
+}
+
+.forma-guruh input {
+    padding: 11px 14px;
+    border-radius: 10px;
+    border: 1.5px solid var(--chegara);
+    background: var(--kiritish-fon);
+    color: var(--matn);
+    font-size: 14px;
+    font-family: 'Nunito', sans-serif;
+    outline: none;
+    transition: border-color .2s;
+}
+
+.forma-guruh input:focus {
+    border-color: #E65100;
+}
+
+.aut-yuborish {
+    padding: 12px;
+    background: #E65100;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 800;
+    font-size: 15px;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+    transition: background .2s, transform .1s;
+}
+
+.aut-yuborish:hover {
+    background: #bf360c;
+    transform: scale(1.02);
+}
+
+.aut-footer-matn {
+    text-align: center;
+    font-size: 13px;
+    color: var(--menyu-matn);
+}
+
+.aut-footer-matn a {
+    color: #E65100;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.xato-xabar {
+    color: #e53935;
+    font-size: 13px;
+    font-weight: 600;
+    display: none;
+}
+
+.xato-xabar.korin {
+    display: block;
+}
+
+.foydalanuvchi-avatar {
+    display: none;
+    align-items: center;
+    gap: 8px;
+    background: #fff3e0;
+    border-radius: 20px;
+    padding: 5px 14px 5px 8px;
+    cursor: pointer;
+    border: 1.5px solid #ffcc80;
+}
+
+body.tungi-rejim .foydalanuvchi-avatar {
+    background: #2a1e0f;
+    border-color: #5a3000;
+}
+
+.foydalanuvchi-avatar.korin {
+    display: flex;
+}
+
+.avatar-doira {
+    width: 28px;
+    height: 28px;
+    background: #E65100;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-weight: 800;
+    font-size: 13px;
+}
+
+.avatar-ismi {
+    font-size: 13px;
+    font-weight: 700;
+    color: #E65100;
+}
+
+.admin-nishon {
+    display: none;
+    align-items: center;
+    gap: 6px;
+    background: #E65100;
+    color: #fff;
+    border-radius: 20px;
+    padding: 5px 14px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 800;
+    border: none;
+    font-family: 'Nunito', sans-serif;
+}
+
+.admin-nishon.korin {
+    display: flex;
+}
+
+.admin-qoplama {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .5);
+    z-index: 9998;
+    align-items: flex-start;
+    justify-content: flex-end;
+    backdrop-filter: blur(3px);
+}
+
+.admin-qoplama.faol {
+    display: flex;
+}
+
+.admin-panel {
+    background: var(--karta-fon);
+    width: 100%;
+    max-width: 520px;
+    height: 100vh;
+    overflow-y: auto;
+    padding: 28px 24px;
+    box-shadow: -8px 0 40px rgba(0, 0, 0, .2);
+    animation: surilib-kirish .3s ease;
+}
+
+@keyframes surilib-kirish {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+.admin-sarlavha {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+}
+
+.admin-sarlavha h2 {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.admin-yopish {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+    color: var(--menyu-matn);
+}
+
+.admin-yopish:hover {
+    color: #E65100;
+}
+
+.admin-statistika {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.stat-karta {
+    background: var(--bolim-fon);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+    border: 1px solid var(--chegara);
+}
+
+.stat-raqam {
+    font-size: 24px;
+    font-weight: 800;
+    color: #E65100;
+}
+
+.stat-yorliq {
+    font-size: 11px;
+    color: var(--menyu-matn);
+    margin-top: 2px;
+}
+
+.admin-bolim {
+    margin-bottom: 22px;
+}
+
+.admin-bolim h3 {
+    font-size: 15px;
+    font-weight: 800;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 2px solid #E65100;
+}
+
+.admin-mahsulot-royxat {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-mahsulot-element {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: var(--bolim-fon);
+    border-radius: 10px;
+    padding: 10px 14px;
+    border: 1px solid var(--chegara);
+}
+
+.admin-mahsulot-element img {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.admin-mahsulot-malumot {
+    flex: 1;
+}
+
+.admin-mahsulot-malumot .ismi {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.admin-mahsulot-malumot .narxi {
+    font-size: 12px;
+    color: #E65100;
+}
+
+.admin-amallar {
+    display: flex;
+    gap: 6px;
+}
+
+.tahrirlash-tugma {
+    background: #fff3e0;
+    color: #E65100;
+    border: 1px solid #ffcc80;
+    padding: 5px 10px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+}
+
+.ochirish-tugma {
+    background: #ffebee;
+    color: #e53935;
+    border: 1px solid #ffcdd2;
+    padding: 5px 10px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+}
+
+body.tungi-rejim .tahrirlash-tugma {
+    background: #3a2200;
+    border-color: #5a3800;
+}
+
+body.tungi-rejim .ochirish-tugma {
+    background: #3a0000;
+    border-color: #5a0000;
+}
+
+.admin-qoshish-forma {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.admin-qoshish-forma input,
+.admin-qoshish-forma select {
+    padding: 10px 13px;
+    border-radius: 9px;
+    border: 1.5px solid var(--chegara);
+    background: var(--kiritish-fon);
+    color: var(--matn);
+    font-family: 'Nunito', sans-serif;
+    font-size: 13px;
+    outline: none;
+}
+
+.admin-qoshish-forma input:focus,
+.admin-qoshish-forma select:focus {
+    border-color: #E65100;
+}
+
+.mahsulot-qoshish-tugma {
+    background: #E65100;
+    color: #fff;
+    border: none;
+    padding: 11px;
+    border-radius: 9px;
+    font-weight: 800;
+    font-size: 14px;
+    cursor: pointer;
+    font-family: 'Nunito', sans-serif;
+}
+
+.mahsulot-qoshish-tugma:hover {
+    background: #bf360c;
+}
+
+.admin-foydalanuvchi-royxat {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-foydalanuvchi-element {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--bolim-fon);
+    border-radius: 10px;
+    padding: 10px 14px;
+    border: 1px solid var(--chegara);
+}
+
+.foydalanuvchi-malumot .f-ismi {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.foydalanuvchi-malumot .f-email {
+    font-size: 12px;
+    color: var(--menyu-matn);
+}
+
+.foydalanuvchi-roli {
+    font-size: 11px;
+    padding: 3px 9px;
+    border-radius: 20px;
+    font-weight: 700;
+}
+
+.rol-admin {
+    background: #fff3e0;
+    color: #E65100;
+}
+
+.rol-foydalanuvchi {
+    background: #e8f5e9;
+    color: #2e7d32;
+}
+
+body.tungi-rejim .rol-foydalanuvchi {
+    background: #0a2e0d;
+    color: #81c784;
+}
+
+@media (min-width: 992px) {
+    .toifa-ichki {
+        flex-wrap: nowrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .banner-rasm {
+        height: 200px;
+    }
+    .qidiruv-paneli {
+        order: 3;
+        flex: 1 1 100%;
+        max-width: 100%;
+        margin-top: 6px;
+    }
+    .admin-statistika {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .footer-toq-sariq-ichki {
+        flex-direction: column;
+    }
+    .footer-kartalar {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .aut-modal {
+        padding: 26px 18px;
+        margin: 0 12px;
+    }
+    .admin-panel {
+        max-width: 100%;
+    }
+}
